@@ -2,6 +2,8 @@
 
 <img width="256" height="256" alt="Isaac" src="https://raw.githubusercontent.com/MrTecHead/The-Isaac-Archive/refs/heads/main/IMG_5024.JPG" />
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/S6S81UQA06)
+
 # The Isaac Archive
 Full of stuff that I made (with or without AI) for anyone to Fork (Please mention me in readme.md) or use.
 
